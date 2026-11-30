@@ -14,12 +14,13 @@ LLM 应用与数据工程 · RAG / Agent · 数据管线与质量治理
 
 | 环节 | 项目 | 已落地的证据 |
 | --- | --- | --- |
-| 数据构建 | [工业缺陷多模态数据管线](https://github.com/MimiQuark/Industrial-Defect-Multimodal-Pipeline) | 程序化标注、模板/VLM 改写、dHash 去重、质量过滤、版本清单和评分导出 |
-| 质量门禁 | [DataGuard](https://github.com/MimiQuark/DataGuard-Data-Quality-Monitoring) | 字段、空输出、标签、图片路径、长度分布、来源版本和跨划分泄漏检查 |
-| 模型评测 | [PCBA YOLOv8](https://github.com/MimiQuark/PCBA-Defect-Detection-YOLOv8) | 固定测试集、逐类别指标、错误分析和固定/分层 train-val 对照入口 |
+| 数据构建 | 工业缺陷多模态数据管线 | 程序化标注、模板/VLM 改写、dHash 去重、质量过滤、版本清单和评分导出 |
+| 质量门禁 | DataGuard | 字段、空输出、标签、图片路径、长度分布、来源版本和跨划分泄漏检查 |
+| 模型评测 | PCBA YOLOv8 | 固定测试集、逐类别指标、错误分析和固定/分层 train-val 对照入口 |
 
 三处对外实验状态分开标注：已有运行结果、已实现但未运行、仅提供实验脚本。
 “过滤后 F1 提升”和“分层划分提升 mAP”目前都没有声称，需在真实实验完成后填写。
+三个项目仓库当前均为私有；公开主页不放置会返回 404 的仓库链接。
 
 ## 大模型应用与 RAG
 
